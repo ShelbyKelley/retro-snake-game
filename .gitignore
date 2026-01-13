@@ -1,3 +1,11 @@
+# Visual Studio
+.vs/
+
+# Configuration
+bin
+*.user
+*.filters
+
 # Prerequisites
 *.d
 
